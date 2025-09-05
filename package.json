@@ -19,14 +19,15 @@
   "peerDependencies": {
     "@omega/icons": ">=2.0.0",
     "@omega/ui-retail": ">=11.0.0",
-    "date-fns": ">=2.0.0",
+    "date-fns": "^4.1.0",
     "react": ">=16.8.0",
     "react-dom": ">=16.8.0"
   },
   "devDependencies": {
-    "@omega/ui-retail": "11.5.0",
     "@omega/icons": "latest",
+    "@omega/ui-retail": "11.5.0",
     "@svgr/webpack": "^8.1.0",
+    "@types/date-fns": "^2.6.3",
     "@types/jest": "^30.0.0",
     "@types/lodash.camelcase": "^4.3.9",
     "@types/lodash.mapkeys": "^4.6.9",
