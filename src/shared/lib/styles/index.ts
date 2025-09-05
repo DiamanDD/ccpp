@@ -1,0 +1,1 @@
+export { customScrollStyle } from './styles';
