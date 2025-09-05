@@ -24,6 +24,7 @@
     "react-dom": ">=16.8.0"
   },
   "devDependencies": {
+    "@omega/ui-retail": "11.5.0",
     "@omega/icons": "latest",
     "@svgr/webpack": "^8.1.0",
     "@types/jest": "^30.0.0",
