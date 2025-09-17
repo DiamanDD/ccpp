@@ -1,5 +1,5 @@
 {
-  "version": "0.0.1",
+  "version": "0.0.1-alpna-43",
   "description": "Библиотека для микрофронтов vacuum_ui",
   "name": "@ccpp/ccpp-vacuum-ui-lib",
   "main": "dist/index.js",
@@ -12,20 +12,20 @@
     "build": "webpack --mode production && npm run build:types",
     "build-ui": "webpack --mode production && npm run build:types",
     "build:dev": "webpack --mode development && npm run build:types",
-    "build:types": "tsc --emitDeclarationOnly",
+    "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
     "build:analyze": "set ANALYZE=true && webpack",
     "pack": "npm run build && npm pack"
   },
   "peerDependencies": {
     "@omega/icons": ">=2.0.0",
-    "@omega/ui-retail": ">=11.0.0",
+    "@omega/ui-retail": ">=11.5.0",
     "date-fns": "^4.1.0",
     "react": ">=16.8.0",
-    "react-dom": ">=16.8.0"
+    "react-dom": ">=16.4.0"
   },
   "devDependencies": {
     "@omega/icons": "latest",
-    "@omega/ui-retail": "11.5.0",
+    "@omega/ui-retail": "11.8.1",
     "@svgr/webpack": "^8.1.0",
     "@types/date-fns": "^2.6.3",
     "@types/jest": "^30.0.0",
@@ -53,7 +53,8 @@
     "typescript": "^5.9.2",
     "webpack": "^5.101.3",
     "webpack-bundle-analyzer": "^4.10.2",
-    "webpack-cli": "^6.0.1"
+    "webpack-cli": "^6.0.1",
+    "prettier": "^3.6.2"
   },
   "dependencies": {
     "@reduxjs/toolkit": "1.7.2",

@@ -1,13 +1,15 @@
 {
-  // see https://www.typescriptlang.org/tsconfig to better understand tsconfigs
 
   "include": [
     "src",
-    "@mf-types"
+    "@mf-types",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.svg"
   ],
   "compilerOptions": {
     "resolveJsonModule": true,
-    "module": "commonjs",
+    "module": "esnext",
     "target": "es5",
     "lib": [
       "dom",
@@ -15,9 +17,9 @@
       "dom.iterable"
     ],
     "declaration": true,
-    "declarationMap": true,
+    "emitDeclarationOnly": true,
     "sourceMap": true,
-    "rootDir": "./src",
+    "rootDir": "src",
     "outDir": "./dist",
     "strict": false,
     "esModuleInterop": true,

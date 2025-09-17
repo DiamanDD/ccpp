@@ -1,1 +1,2 @@
-export {TestModule} from "./testModule"
+export { NtbSkeleton } from './ntb-skeleton';
+export { NtpSkeleton } from './ntp-skeleton';
