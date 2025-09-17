@@ -8,4 +8,5 @@ export const getVacuumError = (error: AxiosError, code: string) => {
   if (data && data.code === code) {
     return data.type;
   }
+  return undefined;
 };

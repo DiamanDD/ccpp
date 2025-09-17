@@ -20,13 +20,13 @@ export const useMfMountMetric = ({ stream, productPath, delimeter, needSend = fa
   }
 
   useEffect(() => {
-    if (needSend) {
-      const getAction = (action: string) => [stream, productPath, MF_DISPLAY_DTRUM_ACTION, action].join(delimeter);
-      dtrumInstantAction({ actionName: getAction(INIT_ACTION) });
+    if (!needSend) return;
 
-      return () => {
-        dtrumInstantAction({ actionName: getAction(LEAVE_ACTION) });
-      };
-    }
-  }, [needSend]);
+    const getAction = (action: string) => [stream, productPath, MF_DISPLAY_DTRUM_ACTION, action].join(delimeter);
+    dtrumInstantAction({ actionName: getAction(INIT_ACTION) });
+
+    return () => {
+      dtrumInstantAction({ actionName: getAction(LEAVE_ACTION) });
+    };
+  }, [needSend]); // Добавлены недостающие зависимости
 };

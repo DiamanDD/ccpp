@@ -1,5 +1,5 @@
 {
-  "version": "0.0.1-alpna-43",
+  "version": "0.0.1-alpna-65",
   "description": "Библиотека для микрофронтов vacuum_ui",
   "name": "@ccpp/ccpp-vacuum-ui-lib",
   "main": "dist/index.js",
@@ -19,7 +19,6 @@
   "peerDependencies": {
     "@omega/icons": ">=2.0.0",
     "@omega/ui-retail": ">=11.5.0",
-    "date-fns": "^4.1.0",
     "react": ">=16.8.0",
     "react-dom": ">=16.4.0"
   },
@@ -27,11 +26,11 @@
     "@omega/icons": "latest",
     "@omega/ui-retail": "11.8.1",
     "@svgr/webpack": "^8.1.0",
-    "@types/date-fns": "^2.6.3",
     "@types/jest": "^30.0.0",
     "@types/lodash.camelcase": "^4.3.9",
     "@types/lodash.mapkeys": "^4.6.9",
     "@types/lodash.pickby": "^4.6.9",
+    "@types/qs": "^6.14.0",
     "@types/react": "^17.0.39",
     "@types/react-dom": "^17.0.25",
     "@types/react-router": "^5.1.20",
@@ -45,6 +44,7 @@
     "jest-enzyme": "^7.1.2",
     "jest-resolve": "^26.6.0",
     "jwt-decode": "^3.1.2",
+    "prettier": "^3.6.2",
     "qs": "^6.10.2",
     "react": "^16.14.0",
     "react-dom": "16.14.0",
@@ -53,11 +53,11 @@
     "typescript": "^5.9.2",
     "webpack": "^5.101.3",
     "webpack-bundle-analyzer": "^4.10.2",
-    "webpack-cli": "^6.0.1",
-    "prettier": "^3.6.2"
+    "webpack-cli": "^6.0.1"
   },
   "dependencies": {
     "@reduxjs/toolkit": "1.7.2",
+    "date-fns": "^4.1.0",
     "lodash.camelcase": "^4.3.0",
     "lodash.mapkeys": "^4.6.0",
     "lodash.pickby": "^4.6.0",

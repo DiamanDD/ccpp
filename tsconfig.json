@@ -1,44 +1,63 @@
 {
-
+  // see https://www.typescriptlang.org/tsconfig to better understand tsconfigs
   "include": [
     "src",
-    "@mf-types",
+    "@mf-types/**/*",
     "**/*.ts",
     "**/*.tsx",
     "**/*.svg"
   ],
   "compilerOptions": {
-    "resolveJsonModule": true,
     "module": "esnext",
     "target": "es5",
     "lib": [
       "dom",
-      "es6",
-      "dom.iterable"
+      "esnext"
     ],
+    "resolveJsonModule": true,
+    "importHelpers": true,
+    // output .d.ts declaration files for consumers
     "declaration": true,
-    "emitDeclarationOnly": true,
+    // output .js.map sourcemap files for consumers
     "sourceMap": true,
-    "rootDir": "src",
-    "outDir": "./dist",
-    "strict": false,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "jsx": "react",
+    // match output dir to input dir. e.g. dist/index instead of dist/src/index
+    "rootDir": "./src",
+    // stricter type-checking for stronger correctness. Recommended by TS
+    "strict": true,
+    // linter checks for common issues
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    // noUnused* overlap with @typescript-eslint/no-unused-vars, can disable if duplicative
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    // use Node's module resolution algorithm, instead of the legacy TS one
     "moduleResolution": "node",
-    "allowSyntheticDefaultImports": true,
-
-    "baseUrl": ".",
+    // transpile JSX to React.createElement
+    "jsx": "react",
+    // interop between ESM and CJS modules. Recommended by TS
+    "esModuleInterop": true,
+    // significant perf increase by skipping checking .d.ts files, particularly those in node_modules. Recommended by TS
+    "skipLibCheck": true,
+    // error out if import and file system have a casing mismatch. Recommended by TS
+    "forceConsistentCasingInFileNames": true,
+    "declarationMap": true,
+    "declarationDir": "./dist",
+    "outDir": "./dist",
+    "baseUrl": "./",
     "paths": {
       "@/*": [
         "src/*"
+      ],
+      "mf_1488_core/*": [
+        "@mf-types/*"
       ]
-    }
-  },
-  "ts-node": {
-    "esm": true,
-    "transpileOnly": true
+    },
+    "typeRoots": [
+      "./@mf-types",
+      "./node_modules/@types",
+      "./node_modules/@types/date-fns",
+
+    ]
   },
   "exclude": [
     "node_modules",
