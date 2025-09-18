@@ -8,7 +8,7 @@ module.exports = {
   output: {
     path: path.resolve(__dirname, 'dist'),
     filename: 'index.js',
-    library: '@vtb/ccpp-common-lib-ui',
+    library: 'CcppVacuumUiLib',
     libraryTarget: 'umd',
     globalObject: 'this',
     clean: true,
@@ -20,6 +20,9 @@ module.exports = {
         exclude: /node_modules/,
         use: {
           loader: 'ts-loader',
+          options: {
+            transpileOnly: true,
+          },
         },
       },
       {
@@ -68,10 +71,26 @@ module.exports = {
       },
     },
     {
-      '@omega/ui-retail': '@omega/ui-retail',
-      '@omega/icons': '@omega/icons',
-      'react-redux': 'react-redux',
-      'react-router-dom': 'react-router-dom',
+      '@omega/ui-retail': {
+        commonjs: '@omega/ui-retail',
+        commonjs2: '@omega/ui-retail',
+        amd: '@omega/ui-retail',
+      },
+      '@omega/icons': {
+        commonjs: '@omega/icons',
+        commonjs2: '@omega/icons',
+        amd: '@omega/icons',
+      },
+      'react-redux': {
+        commonjs: 'react-redux',
+        commonjs2: 'react-redux',
+        amd: 'react-redux',
+      },
+      'react-router-dom': {
+        commonjs: 'react-router-dom',
+        commonjs2: 'react-router-dom',
+        amd: 'react-router-dom',
+      },
     },
     function ({ context, request }, callback) {
       // Игнорируем модули, начинающиеся с mf_1488_core
@@ -80,7 +99,6 @@ module.exports = {
           commonjs: request,
           commonjs2: request,
           amd: request,
-          root: request, // используем полный запрос как имя глобальной переменной
         });
       }
       callback();
