@@ -13,7 +13,7 @@
     "build-ui": "webpack --mode production && npm run build:types",
     "build:dev": "webpack --mode development && npm run build:types",
     "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
-    "build:analyze": "set ANALYZE=true && webpack",
+    "build:analyze": "ANALYZE=true webpack",
     "pack": "npm run build && npm pack"
   },
   "peerDependencies": {
@@ -61,7 +61,8 @@
     "lodash.camelcase": "^4.3.0",
     "lodash.mapkeys": "^4.6.0",
     "lodash.pickby": "^4.6.0",
-    "react-redux": "^7.1.34"
+    "react-redux": "^7.1.34",
+    "tslib": "^2.6.3"
   },
   "overrides": {
     "acorn": "8.14.1",
