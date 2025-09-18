@@ -1,5 +1,5 @@
 {
-  "version": "0.0.1-alpna-65",
+  "version": "0.0.1-alpna-66",
   "description": "Библиотека для микрофронтов vacuum_ui",
   "name": "@ccpp/ccpp-vacuum-ui-lib",
   "main": "dist/index.js",
@@ -13,7 +13,7 @@
     "build-ui": "webpack --mode production && npm run build:types",
     "build:dev": "webpack --mode development && npm run build:types",
     "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
-    "build:analyze": "set ANALYZE=true && webpack",
+    "build:analyze": "ANALYZE=true webpack",
     "pack": "npm run build && npm pack"
   },
   "peerDependencies": {

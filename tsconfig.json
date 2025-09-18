@@ -8,7 +8,7 @@
     "**/*.svg"
   ],
   "compilerOptions": {
-    "module": "esnext",
+    "module": "ESNext",
     "target": "es5",
     "lib": [
       "dom",
@@ -55,8 +55,7 @@
     "typeRoots": [
       "./@mf-types",
       "./node_modules/@types",
-      "./node_modules/@types/date-fns",
-
+      "./node_modules/@types/date-fns"
     ]
   },
   "exclude": [
